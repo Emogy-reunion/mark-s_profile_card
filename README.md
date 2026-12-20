@@ -4,7 +4,8 @@ A responsive, single-file personal profile card built with semantic HTML5, inlin
 
 Live Demo
 
-• Live Site: https://emogy-reunion.github.io/profile-card/ (update with your deployed GitHub Pages link)
+• Live Site: https://emogy-reunion.github.io/mark-s_profile_card
+/
 • Repository: github.com/Emogy-reunion
 
 Features
